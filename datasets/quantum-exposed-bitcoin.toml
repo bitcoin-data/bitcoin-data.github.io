@@ -1,0 +1,45 @@
+name = "Quantum-exposed bitcoin by output type and year"
+category = "transactions"
+tags = ["transactions", "bitcoin-core", "quantum", "mainnet"]
+format = ["csv"]
+author = "Written in Bitcoin"
+license = "CC BY 4.0"
+doi = "10.5281/zenodo.24662663"
+period_start = "2009"
+period_open = true
+description = """
+One CSV row per output type in the UTXO set: unspent outputs, amount, and
+whether the public key is visible before the coins move; a second table splits
+the exposed amount by the year the outputs were created. Computed by Written in
+Bitcoin from the UTXO set of its own Bitcoin Core node. Useful for sizing
+quantum exposure; keys revealed only by spending from reused addresses are not
+counted.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/SpdVpr/written-in-bitcoin-data"
+
+[[links]]
+type = "website"
+url = "https://writteninbitcoin.com/en/quantum"
+
+[[links]]
+type = "download"
+label = "quantum-by-type.csv"
+url = "https://raw.githubusercontent.com/SpdVpr/written-in-bitcoin-data/main/data/quantum-by-type.csv"
+
+[[links]]
+type = "download"
+label = "quantum-by-year.csv"
+url = "https://raw.githubusercontent.com/SpdVpr/written-in-bitcoin-data/main/data/quantum-by-year.csv"
+
+[[links]]
+type = "download"
+label = "Zenodo record"
+url = "https://zenodo.org/records/24662663"
+
+[[links]]
+type = "documentation"
+label = "Column dictionary (README)"
+url = "https://github.com/SpdVpr/written-in-bitcoin-data#quantum-by-typecsv"
