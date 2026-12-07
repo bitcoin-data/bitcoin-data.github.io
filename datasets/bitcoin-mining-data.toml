@@ -1,0 +1,37 @@
+name = "Bitcoin mining difficulty and network data"
+category = "mining"
+tags = ["mining", "difficulty", "hashrate", "headers", "consensus", "mainnet"]
+format = ["csv", "json"]
+author = "Doefin Research"
+license = "CC BY 4.0"
+doi = "10.5281/zenodo.24763653"
+period_start = "2009-01-03"
+period_open = true
+description = """
+One row per 2,016-block difficulty period, with its first block hash, nBits,
+difficulty and change, plus a daily table of hashrate estimated over
+144 and 2,016 blocks. Doefin Research builds both from block headers fetched
+over the peer-to-peer network, checking linkage, proof of work and the
+retarget rule from genesis. Useful for studying difficulty adjustments and
+block times; hashrate is an estimate, noisy over short windows because miners
+set timestamps.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/Doefin/bitcoin-mining-data"
+
+[[links]]
+type = "download"
+label = "difficulty-adjustments.csv"
+url = "https://raw.githubusercontent.com/Doefin/bitcoin-mining-data/main/data/difficulty-adjustments.csv"
+
+[[links]]
+type = "download"
+label = "hashrate-daily.csv"
+url = "https://raw.githubusercontent.com/Doefin/bitcoin-mining-data/main/data/hashrate-daily.csv"
+
+[[links]]
+type = "documentation"
+label = "Datasheet"
+url = "https://github.com/Doefin/bitcoin-mining-data/blob/main/DATASHEET.md"
