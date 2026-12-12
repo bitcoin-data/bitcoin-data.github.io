@@ -2,6 +2,7 @@ name = "Milk Sad weak key addresses"
 category = "transactions"
 tags = ["addresses", "attribution", "forensics", "mainnet"]
 format = ["text"]
+subpages = ["address-and-transaction-labels"]
 author = "Milk Sad research team"
 license = "Not specified (the repository states that a license, possibly CC BY 4.0, is still under consideration)"
 description = """

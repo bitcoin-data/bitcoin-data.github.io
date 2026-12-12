@@ -2,6 +2,7 @@ name = "Bitcoin address subgraph dataset (BASD-8)"
 category = "transactions"
 tags = ["addresses", "attribution", "machine-learning", "mainnet"]
 format = ["csv", "text"]
+subpages = ["address-and-transaction-labels"]
 author = "Yuexin Xiang, Tiantian Li and Yuquan Li"
 doi = "10.1109/BigData55660.2022.10020980"
 license = "CC BY-NC-ND 4.0"

@@ -2,6 +2,7 @@ name = "Bitcoin transaction graphs: training, labelled entities, and CoinJoins"
 category = "transactions"
 tags = ["transactions", "addresses", "coinjoin", "machine-learning"]
 format = ["csv", "parquet", "json"]
+subpages = ["address-and-transaction-labels"]
 author = "Hugo Schnoering and Michalis Vazirgiannis (LIX, École Polytechnique)"
 license = "CC BY 4.0 (data), not specified (code)"
 doi = "10.5281/zenodo.22239037"

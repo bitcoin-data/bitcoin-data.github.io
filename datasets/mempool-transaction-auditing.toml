@@ -2,6 +2,7 @@ name = "Mempool-based transaction auditing recordings"
 category = "p2p-network"
 tags = ["p2p", "mempool", "transactions", "propagation", "timestamps", "mainnet"]
 format = ["csv"]
+subpages = ["transaction-arrival-times"]
 author = "Jannik Albrecht and Ghassan Karame (Ruhr University Bochum)"
 license = "CC BY-NC 4.0 (non-commercial use only)"
 period_start = "2024-10"

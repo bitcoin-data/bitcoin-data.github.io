@@ -2,6 +2,7 @@ name = "Network propagation timing preview (DataForge)"
 category = "p2p-network"
 tags = ["p2p", "propagation", "blocks", "transactions", "fees", "user-agents", "mainnet"]
 format = ["parquet"]
+subpages = ["transaction-arrival-times"]
 author = "DataForge (dataforge-labs)"
 license = "ODC-BY 1.0"
 period_start = "2026-09-27"

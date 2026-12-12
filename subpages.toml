@@ -1,0 +1,24 @@
+# Topic subpages, in the order they appear on the topics page.
+# A subpage collects datasets from any category that answer the same question.
+# A dataset joins one by listing its id in `subpages`; see AGENTS.md for when
+# a dataset fits and when a new subpage is warranted.
+
+[[subpages]]
+id = "transaction-arrival-times"
+name = "Transaction arrival times"
+description = """
+Datasets that record when individual unconfirmed transactions were first seen:
+by a node's mempool, in a peer's inv announcement, or by a third-party service.
+Each gives a per-transaction timestamp taken before confirmation, which the
+blockchain itself does not store.
+"""
+
+[[subpages]]
+id = "address-and-transaction-labels"
+name = "Address and transaction labels"
+description = """
+Datasets that attach a public label to Bitcoin addresses or transactions: an
+owner, a service category, a wallet or protocol, or a ground-truth flag such
+as a known change output. Usable as labels to import into chain analysis
+tools and as ground truth for testing clustering and classification methods.
+"""

@@ -2,6 +2,7 @@ name = "Mempool transaction inter-arrival times"
 category = "transactions"
 tags = ["transactions", "mempool", "timestamps", "mainnet"]
 format = ["text"]
+subpages = ["transaction-arrival-times"]
 author = "Mohammad Hossein Tabatabaei (University of Oslo)"
 license = "CC BY 4.0"
 doi = "10.5281/zenodo.18109894"

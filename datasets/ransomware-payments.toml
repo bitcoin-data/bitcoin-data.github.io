@@ -2,6 +2,7 @@ name = "Ransomware payments in the Bitcoin ecosystem"
 category = "transactions"
 tags = ["addresses", "transactions", "ransomware", "forensics", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Masarah Paquet-Clouston, Bernhard Haslhofer and Benoit Dupont"
 license = "CC BY 4.0"
 doi = "10.5281/zenodo.1238040"

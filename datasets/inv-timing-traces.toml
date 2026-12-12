@@ -2,6 +2,7 @@ name = "Transaction inv timing traces with originator ids"
 category = "p2p-network"
 tags = ["p2p", "transactions", "propagation", "crawler", "timestamps", "mainnet"]
 format = ["csv"]
+subpages = ["transaction-arrival-times"]
 author = "David Mödinger and Franz J. Hauck (Ulm University)"
 license = "CC BY 4.0"
 doi = "10.5281/zenodo.2547395"

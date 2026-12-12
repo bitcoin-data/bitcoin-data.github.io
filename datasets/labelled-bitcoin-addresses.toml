@@ -2,6 +2,7 @@ name = "Bitcoin addresses and their categories"
 category = "transactions"
 tags = ["addresses", "machine-learning", "pools", "coinjoin", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Radosław Michalski, Daria Dziubałtowska and Piotr Macek (Wrocław University of Science and Technology)"
 license = "CC0 1.0"
 doi = "10.7910/DVN/KEWU0N"

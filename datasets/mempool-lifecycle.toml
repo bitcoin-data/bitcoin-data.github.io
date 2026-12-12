@@ -2,6 +2,7 @@ name = "Bitcoin mempool transaction lifecycle"
 category = "transactions"
 tags = ["mempool", "transactions", "fees", "propagation", "mainnet"]
 format = ["parquet"]
+subpages = ["transaction-arrival-times"]
 author = "DataForge (dataforge-labs)"
 license = "ODC-BY 1.0"
 period_start = "2026-08-25"

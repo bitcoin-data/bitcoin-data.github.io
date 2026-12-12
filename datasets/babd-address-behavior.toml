@@ -2,6 +2,7 @@ name = "Bitcoin address behavior dataset (BABD-13)"
 category = "transactions"
 tags = ["addresses", "attribution", "machine-learning", "mainnet"]
 format = ["csv", "json"]
+subpages = ["address-and-transaction-labels"]
 author = "Yuexin Xiang, Yuchen Lei, Ding Bao, Tiantian Li, Qingqing Yang, Wenmao Liu, Wei Ren and Kim-Kwang Raymond Choo"
 license = "CC BY-NC-ND 4.0"
 doi = "10.1109/TIFS.2023.3347894"

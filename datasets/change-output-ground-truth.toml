@@ -2,6 +2,7 @@ name = "Change output ground truth"
 category = "transactions"
 tags = ["transactions", "addresses", "privacy", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Malte Möser and Arvind Narayanan (Princeton University)"
 license = "Not specified"
 period_end = "2021-06"

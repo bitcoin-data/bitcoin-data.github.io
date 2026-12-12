@@ -11,6 +11,9 @@ complete the task from a single request like "add the dataset at <url>".
   create when adding a dataset.
 - `categories.toml`: the allowed categories. Do not add a category without
   asking the maintainers; pick the closest existing one.
+- `subpages.toml`: the topic subpages, each a page at `/topics/<id>/` listing
+  datasets from any category that answer the same question. See
+  [Topic subpages](#topic-subpages).
 - `build.py`: validates all entries and generates the site. Python 3.11+,
   standard library only.
 - `templates/`, `static/`: page template and stylesheet. Leave them alone when
@@ -34,7 +37,7 @@ Read the dataset's own sources before writing anything. Typically:
 Only state facts you verified. If something is unknown, leave the optional
 field out or say so in the description rather than guessing.
 
-### 2. Pick a slug, a category, tags and formats
+### 2. Pick a slug, a category, tags, formats and subpages
 
 - Slug: lowercase kebab-case, usually the repository name, e.g. `stale-blocks`.
   It becomes the file name `datasets/<slug>.toml` and the URL `/datasets/<slug>/`.
@@ -51,6 +54,9 @@ field out or say so in the description rather than guessing.
 - Format: one or more of `csv`, `json`, `jsonl`, `parquet`, `sqlite`, `text`,
   `binary`, describing the files a user downloads. Ask the maintainers before
   adding a format to `FORMATS` in `build.py`.
+- Subpages: read every definition in `subpages.toml` and check the dataset
+  against each one. Most datasets fit none; then leave the field out. See
+  [Topic subpages](#topic-subpages) for the test to apply.
 
 ### 3. Write the entry
 
@@ -63,6 +69,7 @@ the fields:
 | `category`    | yes      | Category id from `categories.toml`. |
 | `tags`        | no       | List of tags, see above. |
 | `format`      | yes      | List of data formats, see above. |
+| `subpages`    | no       | List of subpage ids from `subpages.toml` the dataset belongs on, see [Topic subpages](#topic-subpages). |
 | `description` | yes      | Three short sentences, see below. |
 | `links`       | yes      | One or more `[[links]]` tables. |
 | `license`     | yes      | Free text. Name the data license and, if different, the code license, e.g. `CC0 1.0 (data), MIT (code)`. If there is no license, write `Not specified`. |
@@ -123,9 +130,48 @@ entries without links. Optionally run `python3 build.py` and open
 - In the pull request description, list the sources you used for each claim
   in the description and the license, so a reviewer can check them quickly.
   Mention anything you could not verify.
+- If the entry sets `subpages`, name the file, table or column that makes it
+  fit each one.
 
 ## Updating a dataset
 
 Edit its file under `datasets/`, keep the three-sentence structure, run
 `python3 build.py --check`, and open a pull request titled `Update <name> dataset`
 that says what changed and why.
+
+## Topic subpages
+
+A subpage answers a question people keep asking, such as "which datasets have
+transaction arrival times?", by listing every dataset that can answer it,
+whatever its category. List the subpages and how many datasets each has with:
+
+```sh
+python3 build.py --subpages
+```
+
+A dataset belongs on a subpage when its files contain what the subpage's
+`description` in `subpages.toml` asks for, and you have seen it in the data or
+its documentation: the column, table or file that holds it. A related subject
+is not enough. A mempool snapshot without a per-transaction time does not
+belong on the arrival times page, and a transaction graph with anonymised
+ids and no labels does not belong on the labels page. A dataset may be on
+several subpages. When in doubt, leave it off and say so in the pull request;
+a reviewer can add it.
+
+Subpages differ from tags. A tag is a loose keyword anyone may add and its
+page is generated without explanation. A subpage is curated: it has a written
+definition, a fixed id, and a reviewer checks each dataset against it.
+
+When adding a dataset, do not add a subpage in the same pull request. If the
+new dataset and at least two existing ones would answer a question that no
+subpage covers, suggest the subpage in the pull request description and let
+the maintainers decide. To add a subpage in its own pull request:
+
+- Add a `[[subpages]]` table to `subpages.toml` with a kebab-case `id`, a
+  sentence-case `name`, and a `description` of one or two sentences that
+  states what a dataset's files must contain to qualify. Like dataset
+  descriptions, it is timeless and names no individual dataset.
+- Go through every file in `datasets/`, not only the ones with a matching
+  tag, and add the id to each entry that qualifies.
+- In the pull request description, list the entries you considered and left
+  off, with the reason.

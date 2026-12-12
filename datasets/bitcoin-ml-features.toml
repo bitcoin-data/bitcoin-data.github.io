@@ -2,6 +2,7 @@ name = "Bitcoin blockchain optimized for machine learning prediction model"
 category = "transactions"
 tags = ["transactions", "fees", "machine-learning", "blocks", "mainnet"]
 format = ["csv", "json"]
+subpages = ["transaction-arrival-times"]
 author = "Enrico Tedeschi (UiT The Arctic University of Norway)"
 license = "CC0 1.0"
 doi = "10.18710/8IKVEU"

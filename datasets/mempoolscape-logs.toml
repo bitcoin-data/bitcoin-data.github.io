@@ -2,6 +2,7 @@ name = "MempoolScape Bitcoin mempool logs"
 category = "transactions"
 tags = ["mempool", "mainnet", "timestamps", "transactions"]
 format = ["json"]
+subpages = ["transaction-arrival-times"]
 author = "Haseeb Saeed and the Blockchain lab at SEECS, National University of Sciences and Technology"
 license = "CC BY-SA 4.0"
 period_start = "2020-12"

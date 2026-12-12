@@ -29,6 +29,7 @@ follow. By hand:
 | `category`    | yes      | One of the ids in [`categories.toml`](./categories.toml). |
 | `tags`        | no       | List of lowercase kebab-case tags, e.g. `["blocks", "mainnet"]`. Reuse existing tags where possible, see the [tags page](https://bitcoin-data.github.io/tags/). |
 | `format`      | yes      | List of data formats: `csv`, `json`, `jsonl`, `parquet`, `sqlite`, `text`, `binary`. |
+| `subpages`    | no       | List of topic subpage ids from [`subpages.toml`](./subpages.toml), e.g. `["transaction-arrival-times"]`, see below. |
 | `description` | yes      | Three short sentences, see below. |
 | `links`       | yes      | One or more `[[links]]` tables with `type`, `url` and an optional `label`. Types: `repository`, `website`, `download`, `documentation`, `paper`, `other`. |
 | `license`     | yes      | Free text, e.g. `CC0 1.0` or `CC0 1.0 (data), MIT (code)`. |
@@ -59,6 +60,16 @@ When a file stores a raw block header and no time column, `nTime` is the
 uint32 little-endian at byte offset 68 of the 80-byte header: use the earliest
 as the start and, for a closed series, the latest as the end, written as
 `YYYY-MM-DD` UTC.
+
+### Topic subpages
+
+A [topic subpage](https://bitcoin-data.github.io/topics/) lists the datasets
+from any category that answer the same question, for example all datasets
+with transaction arrival times. The subpages are defined in
+[`subpages.toml`](./subpages.toml), each with a description of what a dataset
+must contain to be listed. Add a subpage's id to `subpages` only when the
+dataset's files contain that; most datasets are on none. To propose a new
+subpage, open an issue or a separate pull request.
 
 ### Example
 
@@ -92,13 +103,14 @@ url = "https://raw.githubusercontent.com/bitcoin-data/stale-blocks/master/stale-
 python3 build.py            # writes the site to site/
 python3 build.py --check    # only validates the entries
 python3 build.py --tags     # lists the tags in use, with counts
+python3 build.py --subpages # lists the topic subpages, with counts
 ```
 
 With Nix: `nix-shell -p python3 --run "python3 build.py"`.
 
 Besides the HTML pages, the generated site contains:
 
-- `datasets.json`: all entries as JSON.
+- `datasets.json`: all entries and the topic subpages as JSON.
 - `llms.txt` and `llms-full.txt`: a plain-text index of the datasets for AI
   agents, short and with full descriptions.
 - `sitemap.xml` and `robots.txt` for search engines, and schema.org `Dataset`

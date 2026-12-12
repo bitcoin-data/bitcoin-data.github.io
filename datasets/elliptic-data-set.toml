@@ -2,6 +2,7 @@ name = "Elliptic data set"
 category = "transactions"
 tags = ["forensics", "machine-learning", "mainnet", "transactions"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Elliptic"
 license = "CC BY-NC-ND 4.0"
 description = """

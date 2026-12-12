@@ -2,6 +2,7 @@ name = "Illicit Bitcoin addresses from HackForums"
 category = "transactions"
 tags = ["addresses", "attribution", "forensics", "mainnet"]
 format = ["csv", "json"]
+subpages = ["address-and-transaction-labels"]
 author = "Abdoul Nasser Hassane Amadou, Arnaud Legout, Imane Fouad, Konstantin Avrachenkov and Anas Motii (Inria and UM6P)"
 license = "Not specified"
 period_start = "2009-01-03"

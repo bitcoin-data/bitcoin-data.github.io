@@ -48,7 +48,7 @@ def sentences(text):
     return [s for s in re.split(r"(?<=[.!?])\s+", text) if s]
 
 
-def render(datasets, categories_by_id):
+def render(datasets, categories_by_id, subpages_by_id):
     out = [MARKER, ""]
     n = len(datasets)
     out.append(f"## Dataset preview ({n} changed {'entry' if n == 1 else 'entries'})")
@@ -84,6 +84,8 @@ def render(datasets, categories_by_id):
         if d["doi"]:
             rows.append(("DOI", f"[{d['doi']}](https://doi.org/{d['doi']})"))
         rows.append(("Tags", ", ".join(d["tags"]) if d["tags"] else "none"))
+        if d["subpages"]:
+            rows.append(("Topics", ", ".join(subpages_by_id[s]["name"] for s in d["subpages"])))
         rows.append(("Description", f"{len(sents)} sentences, {len(desc.split())} words"))
         out.append("| Field | Value |")
         out.append("| --- | --- |")
@@ -128,7 +130,8 @@ def main(argv):
         return 0
 
     categories = build.load_categories()
-    by_slug = {d["slug"]: d for d in build.load_datasets(categories)}
+    subpages = build.load_subpages()
+    by_slug = {d["slug"]: d for d in build.load_datasets(categories, subpages)}
     missing = [s for s in wanted if s not in by_slug]
     if missing:
         print(f"warning: changed but not loadable: {', '.join(missing)}", file=sys.stderr)
@@ -138,7 +141,8 @@ def main(argv):
         return 0
 
     categories_by_id = {c["id"]: c for c in categories}
-    out_path.write_text(render(datasets, categories_by_id), encoding="utf-8")
+    subpages_by_id = {s["id"]: s for s in subpages}
+    out_path.write_text(render(datasets, categories_by_id, subpages_by_id), encoding="utf-8")
     print(f"wrote {out_path} for {len(datasets)} entry/entries")
     return 0
 

@@ -2,6 +2,7 @@ name = "Lightning Network cross-layer deanonymization data"
 category = "lightning"
 tags = ["channels", "nodes", "addresses", "transactions", "topology", "mainnet"]
 format = ["csv", "json"]
+subpages = ["address-and-transaction-labels"]
 author = "Matteo Romiti, Friedhelm Victor, Pedro Moreno-Sanchez, Peter Sebastian Nordholt, Bernhard Haslhofer, Matteo Maffei (AIT Austrian Institute of Technology, TU Berlin, IMDEA Software Institute, Chainalysis, TU Wien)"
 license = "CC BY 4.0"
 doi = "10.5281/zenodo.4482107"

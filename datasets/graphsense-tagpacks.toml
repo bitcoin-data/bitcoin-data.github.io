@@ -2,6 +2,7 @@ name = "GraphSense public TagPacks"
 category = "transactions"
 tags = ["addresses", "attribution", "forensics", "mainnet"]
 format = ["text"]
+subpages = ["address-and-transaction-labels"]
 author = "Bernhard Haslhofer, Melitta Dragaschnig, Rainer Stütz, Matteo Romiti and Gibran Gomez (GraphSense)"
 license = "MIT"
 period_open = true

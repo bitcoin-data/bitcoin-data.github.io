@@ -2,6 +2,7 @@ name = "WatchYourBack address tags"
 category = "transactions"
 tags = ["addresses", "attribution", "privacy", "channels", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Gibran Gomez, Pedro Moreno-Sanchez and Juan Caballero (IMDEA Software Institute)"
 license = "GPL-3.0; aggregated third-party tags carry their own terms"
 description = """

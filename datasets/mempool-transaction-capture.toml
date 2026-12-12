@@ -2,6 +2,7 @@ name = "Bitcoin memory pool transaction capture"
 category = "transactions"
 tags = ["mempool", "transactions", "fees", "mainnet"]
 format = ["text"]
+subpages = ["transaction-arrival-times"]
 author = "Zening Zhao, Jinsong Wang (Tianjin University of Technology)"
 license = "CC BY 4.0"
 doi = "10.17632/t2x25md2pj.1"

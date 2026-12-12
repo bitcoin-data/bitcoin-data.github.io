@@ -2,6 +2,7 @@ name = "CoinJoin input-output mappings"
 category = "transactions"
 tags = ["coinjoin", "privacy", "transactions", "wasabi"]
 format = ["json", "csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Jiri Gavenda, Petr Svenda, Stanislav Bobon and Vladimir Sedlacek (CRoCS, Masaryk University)"
 license = "MIT"
 period_start = "2025-04-10"

@@ -2,6 +2,7 @@ name = "Mining pool reward distribution (A Deep Dive into Bitcoin Mining Pools)"
 category = "mining"
 tags = ["mining", "pools", "coinbase", "addresses", "transactions", "mainnet"]
 format = ["json", "csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Matteo Romiti, Aljosha Judmayer, Alexei Zamyatin, Bernhard Haslhofer (AIT Austrian Institute of Technology, SBA Research, Imperial College London)"
 license = "CC BY 4.0"
 doi = "10.5281/zenodo.3256312"

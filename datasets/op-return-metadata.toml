@@ -2,6 +2,7 @@ name = "Bitcoin OP_RETURN metadata"
 category = "transactions"
 tags = ["transactions", "timestamps", "policy", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Massimo Bartoletti and Livio Pompianu (University of Cagliari), Bryn Bellomy"
 license = "CC0 1.0"
 doi = "10.7910/DVN/MOLW81"

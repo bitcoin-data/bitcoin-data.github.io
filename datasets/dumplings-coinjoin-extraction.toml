@@ -2,6 +2,7 @@ name = "Dumplings CoinJoin extraction scan"
 category = "transactions"
 tags = ["transactions", "coinjoin", "privacy", "mainnet"]
 format = ["text", "json"]
+subpages = ["address-and-transaction-labels"]
 author = "Petr Švenda (Masaryk University)"
 license = "CC BY 4.0 (data), MIT (analysis code); the Dumplings fork states none"
 doi = "10.5281/zenodo.17870024"

@@ -2,6 +2,7 @@ name = "MBAL annotated crypto address labels"
 category = "transactions"
 tags = ["addresses", "attribution", "forensics", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Jiahao He, Sen Yang, Yi Dong, Ruiying Jiang, Ziling Pan, Ting Chen, Shuwei Song, Xiapu Luo, Jiachi Chen and Yi Zhang"
 license = "CC0 1.0"
 doi = "10.1016/j.bcra.2026.100555"

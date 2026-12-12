@@ -2,6 +2,7 @@ name = "OFAC sanctioned digital currency addresses"
 category = "transactions"
 tags = ["addresses", "attribution", "forensics", "mainnet"]
 format = ["text", "json"]
+subpages = ["address-and-transaction-labels"]
 author = "0xB10C"
 license = "MIT (tool); the addresses come from the US Treasury SDN list"
 period_open = true

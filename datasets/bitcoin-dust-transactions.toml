@@ -2,6 +2,7 @@ name = "Bitcoin dust transactions"
 category = "transactions"
 tags = ["transactions", "addresses", "dust", "mainnet"]
 format = ["text", "csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Matteo Loporchio and Damiano Di Francesco Maesa (University of Pisa)"
 license = "CC BY 4.0 (data), not specified (code)"
 doi = "10.5281/zenodo.7696453"

@@ -2,6 +2,7 @@ name = "The Bitcoin brain drain"
 category = "transactions"
 tags = ["addresses", "transactions", "privacy", "pools", "mainnet"]
 format = ["csv", "text"]
+subpages = ["address-and-transaction-labels"]
 author = "Marie Vasek, Joseph Bonneau, Ryan Castellucci, Cameron Keith and Tyler Moore (University of Tulsa)"
 license = "CC0 1.0"
 doi = "10.7910/DVN/RZHL3X"

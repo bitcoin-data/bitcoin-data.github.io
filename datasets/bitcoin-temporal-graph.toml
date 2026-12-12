@@ -2,6 +2,7 @@ name = "BitcoinTemporalGraph"
 category = "transactions"
 tags = ["transactions", "addresses", "timestamps", "machine-learning", "mainnet"]
 format = ["binary", "csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Hugo Schnoering and Michalis Vazirgiannis (LIX, École Polytechnique)"
 license = "CC BY 4.0"
 doi = "10.6084/m9.figshare.26305093"

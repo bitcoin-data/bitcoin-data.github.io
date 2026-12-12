@@ -2,6 +2,7 @@ name = "Sextortion spam Bitcoin addresses"
 category = "transactions"
 tags = ["addresses", "transactions", "mainnet"]
 format = ["csv"]
+subpages = ["address-and-transaction-labels"]
 author = "Masarah Paquet-Clouston, Matteo Romiti, Bernhard Haslhofer, Tomas Charvat"
 license = "CC BY 4.0"
 doi = "10.5281/zenodo.3515198"

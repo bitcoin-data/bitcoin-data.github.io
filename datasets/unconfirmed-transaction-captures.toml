@@ -2,6 +2,7 @@ name = "Unconfirmed transaction captures"
 category = "transactions"
 tags = ["addresses", "mainnet", "mempool", "privacy", "transactions"]
 format = ["csv"]
+subpages = ["transaction-arrival-times"]
 author = "Kai Wang, Maike Tong, Changhao Wu, Jun Pang, Chen Chen, Xiapu Luo and Weili Han (Fudan University)"
 license = "Not specified"
 description = """
