@@ -1,0 +1,27 @@
+name = "Bitcoin memory pool transactions (Zhao and Wang)"
+category = "transactions"
+tags = ["mempool", "transactions", "fees", "timestamps", "mainnet"]
+format = ["text"]
+author = "Zening Zhao and Jinsong Wang (Tianjin University of Technology)"
+license = "CC BY 4.0"
+doi = "10.17632/t2x25md2pj.1"
+period_start = "2021-04-19"
+period_end = "2021-04-23"
+description = """
+An SQL dump of transactions seen in a node's mempool, one record per
+transaction with txid, fee, size, initiation time, block height at that time,
+dependencies, ancestor and descendant counts, version, locktime, inputs and
+outputs. Researchers at Tianjin University of Technology collected it with
+their own Bitcoin full node during a period of congestion. Useful for studying
+unconfirmed transaction dependencies; the capture misses some transactions.
+"""
+
+[[links]]
+type = "download"
+label = "Mendeley Data record (MemoryPool.sql)"
+url = "https://data.mendeley.com/datasets/t2x25md2pj/1"
+
+[[links]]
+type = "other"
+label = "IEEE DataPort copy (subscription required)"
+url = "https://doi.org/10.21227/m3hn-d118"
