@@ -1,0 +1,42 @@
+name = "Lightning Network daily gossip snapshots (Bitcoin Data Labs)"
+category = "lightning"
+tags = ["gossip", "channels", "nodes", "topology", "fees", "mainnet"]
+format = ["parquet"]
+author = "Saurabh Kumar (Bitcoin Data Labs)"
+license = "CC BY 4.0"
+doi = "10.5281/zenodo.24292147"
+period_start = "2023-05-08"
+period_end = "2026-11-15"
+description = """
+Daily Parquet snapshots of the public Lightning gossip graph: one row per node
+with alias, address types and feature bits, one row per channel direction with
+capacity and fee policy, plus a per-day quality manifest. Bitcoin Data Labs
+captured them from its own LND node with describegraph. Useful for studying
+topology, fees and client features over time; the vantage node was replaced
+partway, so compare levels only within one epoch.
+"""
+
+[[links]]
+type = "website"
+label = "Live dashboard"
+url = "https://lightning.bitcoindatalabs.org"
+
+[[links]]
+type = "download"
+label = "Zenodo record (yearly archives)"
+url = "https://zenodo.org/records/24292148"
+
+[[links]]
+type = "download"
+label = "Hugging Face data directory (per-day files)"
+url = "https://huggingface.co/datasets/BitcoindataLabs/ln-gossip-daily/tree/main/data"
+
+[[links]]
+type = "paper"
+label = "Does Client Diversity Protect the Lightning Network?"
+url = "https://doi.org/10.48550/arXiv.2610.20952"
+
+[[links]]
+type = "paper"
+label = "Who Patches the Lightning Network?"
+url = "https://doi.org/10.48550/arXiv.2610.30350"
