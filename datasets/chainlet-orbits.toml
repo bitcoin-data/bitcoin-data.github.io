@@ -1,0 +1,35 @@
+name = "Chainlet orbits address embeddings"
+category = "transactions"
+tags = ["addresses", "machine-learning", "ransomware", "forensics", "mainnet"]
+format = ["csv"]
+author = "Poupak Azad, Baris Coskunuzer, Murat Kantarcioglu and Cuneyt Gurcan Akcora"
+license = "Not specified"
+doi = "10.57967/hf/4035"
+period_start = "2010"
+period_end = "2018"
+description = """
+A tab-separated file with one row per address and day: the address, the day,
+a label and counts of the address's structural roles (orbits) in pairs of
+linked transactions. The authors computed it from the transaction graph and
+attached ransomware labels from BitcoinHeist sources, darknet labels from the
+Grams archive and further entity labels. Useful for address classification;
+the origin of the exchange, service, gambling and mining labels is undocumented.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/chainletRepo/chainlet"
+
+[[links]]
+type = "website"
+url = "https://fdatalab.github.io/Chainlet-Orbits/"
+
+[[links]]
+type = "download"
+label = "Bitcoin_Orbits.csv"
+url = "https://huggingface.co/datasets/Chainlet/Blockchain_Orbits/resolve/main/Bitcoin_Orbits.csv"
+
+[[links]]
+type = "paper"
+label = "Chainlet Orbits: Topological Address Embedding for the Bitcoin Blockchain"
+url = "https://arxiv.org/abs/2306.07974"
