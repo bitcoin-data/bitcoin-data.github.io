@@ -1,0 +1,35 @@
+name = "Written in Bitcoin open data"
+category = "blocks"
+tags = ["op-return", "blocks", "coinbase", "history", "mainnet"]
+format = ["csv"]
+author = "Written in Bitcoin"
+license = "CC BY 4.0 (data), MIT (code)"
+doi = "10.5281/zenodo.24662663"
+period_start = "2009"
+period_open = true
+description = """
+Small CSV summary tables: bytes and records of data written into blocks per
+calendar year, split by channel such as OP_RETURN, ordinals, stamps and runes,
+and unspent bitcoin with a visible public key by output type and creation
+year. Written in Bitcoin computes them on its own Bitcoin Core node. Useful
+for tracking non-payment data and quantum exposure; tables are aggregates
+overwritten each update, with past versions kept as snapshots.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/SpdVpr/written-in-bitcoin-data"
+
+[[links]]
+type = "website"
+url = "https://writteninbitcoin.com"
+
+[[links]]
+type = "download"
+label = "data/ directory"
+url = "https://github.com/SpdVpr/written-in-bitcoin-data/tree/main/data"
+
+[[links]]
+type = "other"
+label = "Hugging Face mirror"
+url = "https://huggingface.co/datasets/WrittenInBitcoin/written-in-bitcoin-open-data"
