@@ -1,0 +1,36 @@
+name = "Exchange addresses and large-mover labels (QuBTC replication data)"
+category = "transactions"
+tags = ["addresses", "attribution", "mainnet"]
+format = ["csv", "parquet"]
+author = "Yulin Liu (Swiss Quantum Economics AI Lab)"
+license = "CC BY 4.0 (data), MIT (code)"
+doi = "10.7910/DVN/THUHEB"
+period_start = "2022-09-09"
+period_end = "2026-08-06"
+description = """
+Replication data for a study of Bitcoin's quantum vulnerability, including
+CSV lists of exchange addresses and of keys that sent large amounts on one
+day, the latter with entity, type, confidence and a source URL. Addresses come
+from exchange proof-of-reserve releases, large movers from block explorers and
+news, and on-chain tables from BigQuery. Useful as entity labels; exchange
+addresses are mostly OKX, and most large movers stay unlabelled.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/YulinLiu20/QuBTC"
+
+[[links]]
+type = "download"
+label = "Harvard Dataverse record"
+url = "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/THUHEB"
+
+[[links]]
+type = "download"
+label = "Data_S1_exchange_addresses.csv"
+url = "https://dataverse.harvard.edu/api/access/datafile/14314653"
+
+[[links]]
+type = "download"
+label = "Data_S2_large_movers_labeled.csv"
+url = "https://dataverse.harvard.edu/api/access/datafile/14314684"
