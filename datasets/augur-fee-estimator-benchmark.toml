@@ -1,0 +1,25 @@
+name = "Fee estimator benchmark data (Block Augur)"
+category = "transactions"
+tags = ["fees", "mempool", "blocks", "mainnet"]
+format = ["csv"]
+author = "Block"
+license = "Not specified (data), Apache-2.0 (code)"
+period_start = "2025-01-01"
+period_end = "2025-06-30"
+description = """
+Two CSV files in one zip: one row per block with hash, time, height and
+fee-rate percentiles, and one row per fee estimate with time, provider, block
+target, fee rate and confidence. Block published them with the code that
+benchmarks its Augur estimator against WhatTheFee, Blockstream, mempool.space
+and bitcoiner.live. Useful for comparing fee estimators; the fee-rate unit is
+not documented and providers are sampled at different rates.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/block/bitcoin-augur-benchmarking"
+
+[[links]]
+type = "download"
+label = "benchmark_data_2025_jan_jun.zip"
+url = "https://pricing.bitcoin.block.xyz/benchmark_data_2025_jan_jun.zip"
