@@ -1,0 +1,27 @@
+name = "BitcoinAbuse reports"
+category = "transactions"
+tags = ["addresses", "attribution", "forensics", "ransomware", "mainnet"]
+format = ["csv"]
+author = "Sergio Serusi (University of Cagliari)"
+license = "CC0 1.0"
+doi = "10.7910/DVN/SMPQBQ"
+period_start = "2017-05-16"
+period_end = "2020-05-15"
+description = """
+A CSV of abuse reports, one row per report with a Bitcoin address, a numeric
+abuse type, the abuser's name or email, a free-text description, the
+reporter's country and a timestamp. A University of Cagliari researcher
+collected the reports from the bitcoinabuse.com website. Useful for labelling
+scam, ransomware and extortion addresses; reports are unverified user
+submissions and the descriptions contain raw, often abusive text.
+"""
+
+[[links]]
+type = "download"
+label = "Harvard Dataverse record"
+url = "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SMPQBQ"
+
+[[links]]
+type = "download"
+label = "DatasetBitcoinAbuse.csv"
+url = "https://dataverse.harvard.edu/api/access/datafile/3859925"
