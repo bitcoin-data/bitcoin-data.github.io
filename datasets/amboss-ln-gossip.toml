@@ -1,0 +1,35 @@
+name = "Lightning channel gossip events with closure types (Amboss)"
+category = "lightning"
+tags = ["gossip", "channels", "fees", "machine-learning", "mainnet"]
+format = ["csv"]
+author = "Amboss"
+license = "CC BY 4.0 (data), MIT (code)"
+period_start = "2022-06-09"
+period_end = "2024-10-14"
+description = """
+A CSV of Lightning gossip events, one row per channel update with funding
+outpoint, capacity, both endpoints' fee policies and aliases, open or closed
+status, closure type (mutual, forced, penalty) and the funding block height.
+Amboss collected it from gossip messages and published it with a channel
+closure prediction benchmark. Useful for studying channel lifetimes; the first
+day records the whole existing graph as artificial openings.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/AmbossTech/ln-channel-closure-prediction"
+
+[[links]]
+type = "download"
+label = "tgbl-ln_edgelist.csv"
+url = "https://huggingface.co/datasets/Amboss-Tech/ln-gossip/resolve/main/tgbl-ln_edgelist.csv"
+
+[[links]]
+type = "documentation"
+label = "Dataset card"
+url = "https://huggingface.co/datasets/Amboss-Tech/ln-gossip"
+
+[[links]]
+type = "paper"
+label = "Predicting Channel Closures in the Lightning Network with Machine Learning"
+url = "https://arxiv.org/abs/2605.12759"
